@@ -21,6 +21,8 @@ Viktiga delar:
 - Byråkrati, tar tid innan vissa åtgärder/projekt/utrustning kommer på plats
 - Strömavbrott, ger avbrott, dvs man förlorar intäkt under viss tid
 - Hårdvarufel, vissa maskiner går sönder efter en stund.
+- Räd från polismyndighet
+- Övervakning av säkerhetspolis
 
 Förslag på utrustning
 - 28.8k modem
