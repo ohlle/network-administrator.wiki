@@ -4,13 +4,20 @@ Du tar anställning som Nätverksadministratör. Ditt jobb är att tillhanda hå
 
 Viktiga delar:
 - Bandwidth ("pengar"), förslagsvis kanske dela det i Up och Down kanske?
+- Hardvare, som ger möjlighet till Bandwidth
+- Energy, man måste ha energi till Utrustningen
 - Projects (projekt man kan starta/köpa)
 - Skunkwork, (abilities aktiverbara egenskaper)
-- Outsourca support
+- Support
 
-Saker som slöar ner
-- Hacker attacker
-- Byråkrati
-- Strömavbrott
-- Hårdvarufel
+Saker som slöar ner den generella framgången
+- Hacker attacker, typ aktiverbara random aktiviteter som sänker Bandwidth temporärt.
+- Byråkrati, tar tid innan vissa åtgärder/projekt/utrustning kommer på plats
+- Strömavbrott, ger avbrott, dvs man förlorar intäkt under viss tid
+- Hårdvarufel, vissa maskiner går sönder efter en stund.
 
+Förslag på utrustning
+- 28.8k modem
+- ISDN 128k
+- ISDN dual channel 256k
+- ...
