@@ -3,12 +3,13 @@ Förslag på koncept:
 Du tar anställning som Nätverksadministratör. Ditt jobb är att tillhanda hålla olika typer av service.
 
 Viktiga delar:
-- Bandwidth ("pengar"), förslagsvis kanske dela det i Up och Down kanske?
+- Bandwidth, ("pengar") förslagsvis kanske dela det i Up och Down kanske?
 - Hardvare, som ger möjlighet till Bandwidth
 - Energy, man måste ha energi till Utrustningen
-- Projects (projekt man kan starta/köpa)
+- Projects, (projekt man kan starta/köpa)
 - Skunkwork, (abilities aktiverbara egenskaper)
-- Support
+- Support, (underhåll av olika funktioner)
+- Adds (reklam, ett sätt att få in pengar på)
 
 Saker som slöar ner den generella framgången
 - Hacker attacker, typ aktiverbara random aktiviteter som sänker Bandwidth temporärt.
