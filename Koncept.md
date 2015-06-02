@@ -9,7 +9,8 @@ Viktiga delar:
 - Projects, (projekt man kan starta/köpa)
 - Skunkwork, (abilities aktiverbara egenskaper)
 - Support, (underhåll av olika funktioner)
-- Adds (reklam, ett sätt att få in pengar på)
+- Adds, (reklam, ett sätt att få in pengar på)
+- Uptime, effektivitet på intjänade pengar 0-100% (Tack Johannes för idén)
 
 "Random" händelser:
 - Kampanjpris på olika Hardware som gör dem billigare
