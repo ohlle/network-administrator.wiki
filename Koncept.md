@@ -4,8 +4,8 @@ Du tar anställning som Nätverksadministratör. Ditt jobb är att tillhanda hå
 
 Viktiga delar:
 - Bandwidth, ("pengar") förslagsvis kanske dela det i Up och Down kanske?
-- Hardvare, som ger möjlighet till Bandwidth
-- Energy, man måste ha energi till Utrustningen
+- Hardware, som ger möjlighet till Bandwidth
+- Energy, man måste ha energi till Hardware
 - Projects, (projekt man kan starta/köpa)
 - Skunkwork, (abilities aktiverbara egenskaper)
 - Support, (underhåll av olika funktioner)
